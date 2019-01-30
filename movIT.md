@@ -1,1 +1,2 @@
-mowIT hat das Ziel ...
+mowIT hat das Ziel Rasenmäher zu bewegen
+
