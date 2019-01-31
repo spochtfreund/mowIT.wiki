@@ -1,0 +1,27 @@
+# Anforderungen
+## Systemanforderungen
+
+Brainstorming aus WhatsApp-Gruppe (zu vervollständigen, sortieren, ...). 
+
+[27.1., 16:44] Stefan Buhrs:
+- Muss 1500 m^2 packen
+- Darf sich nicht durch Laub, kleine Äste und Eicheln beeinträchtigen lassen
+- Muss sicher sein (v.a. gegen Kinder)
+- Soll geplante Bahnen abfahren (nicht zufällig). 
+
+[27.1., 16:52] Christian Heep: 
+- das System muss dem Nutzer die Möglichkeit bieten, Informationen abzurufen.  
+
+[27.1., 16:53] Christian Heep: 
+- das System muss dem Nutzer die Möglichkeit bieten, über eine App den Mähvorgang zu starten und zu stoppen.  
+[27.1., 16:54] Christian Heep: 
+- Das System darf nicht auf eine Technologie für die App beschränkt sein. Android muss, Apple darf nicht. 😉. 
+[27.1., 16:55] Christian Heep: 
+- das System muss den aktuellen Energiespeicher auslesen können und auf dieser Basis eine Reichweite berechnen können.  
+[27.1., 16:56] Christian Heep: 
+- wird der Arbeitsvorgang unterbrochen muss bei Wiederaufnahme an der Stelle fortgesetzt werden, an der gestoppt wurde.  
+[27.1., 16:57] Stefan Buhrs: 
+- Das System muss immer zur Basis zurückkehren, bevor der Energiespeicher leer ist. 
+
+[27.1., 18:10] Christian Heep: Wie is n das mit Flächen auf denen viele Bäume oder Büsche stehen. Oder wenn die Fläche um das Haus herum geht? Soll so was auch unterstütz werden? Das soll doch optisch funktionieren, oder?
+
