@@ -11,7 +11,7 @@
 |Kosten|0$|0$|0$(public)/9$(private)|10$|0$|
 |Sonstiges|||Alles auf einer Plattform/Seite|(Jira)|||
 
-# GitHub Wiki
+## GitHub Wiki
 
 ### Mathematische Formeln
 
