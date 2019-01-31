@@ -8,3 +8,5 @@ _Quelle: https://de.wikipedia.org/wiki/Fahrerloses_Transportfahrzeug_
 vL = &omega; x (r + w/2)  
 vR = &omega; x (r + w/2)  
 &omega; = (vR-vL)/w
+
+<math>3\vec x+3\vec y</math>
