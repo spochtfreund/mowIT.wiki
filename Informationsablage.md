@@ -1,4 +1,4 @@
-# Lösungen
+# Ansätze
 
 |   |txt+git|doc+git|GitHub Wiki|Confluence|Google Docs|
 |---|---|---|---|---|---|
