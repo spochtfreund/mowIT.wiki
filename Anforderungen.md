@@ -23,7 +23,10 @@ Brainstorming aus WhatsApp-Gruppe (zu vervollständigen, sortieren, ...).
 [27.1., 16:57] Stefan Buhrs: 
 - Das System muss immer zur Basis zurückkehren, bevor der Energiespeicher leer ist. 
 
-[27.1., 18:10] Christian Heep: Wie is n das mit Flächen auf denen viele Bäume oder Büsche stehen. Oder wenn die Fläche um das Haus herum geht? Soll so was auch unterstütz werden? Das soll doch optisch funktionieren, oder?
+[27.1., 18:10] Christian Heep:  
+--Wie is n das mit Flächen auf denen viele Bäume oder Büsche stehen. Oder wenn die Fläche um das Haus herum geht? Soll so was auch unterstütz werden? Das soll doch optisch funktionieren, oder?--  
+- Das System muss statische (Baum) und dynamische (Mensch) Hindernisse auf der Rasenfläche tolerieren.
+- Das System muss mit Rasenflächen zurechtkommen, die durch Hindernisse unterbrochen sind (Baum, Haus, ...).
 
 [28.1., 18:56] Hendrik Jörns:  
 - Ach ja bei den Anforderungen ist natürlich der Autostart Mechanismus nicht zu vergessen.
