@@ -19,6 +19,9 @@ GitHub Repository
 |Kosten|0$|0$|0$(public)/7$-25$(private)|10$|0$|
 |Sonstiges|||Alles auf einer Plattform/Seite|(Jira)|||
 
+[[Pricing GitHub|https://github.com/pricing]]  
+[[Pricing Confluence|https://de.atlassian.com/software/confluence/pricing]]
+
 ## GitHub Wiki
 
 ### Markdown
