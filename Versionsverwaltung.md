@@ -1,3 +1,11 @@
+## Code
+
+GitHub Repository
+
+## Sonstiges
+
+:warning: Abzustimmen :warning:
+
 # Ansätze
 
 |   |txt+git|doc+git|GitHub Wiki|Confluence|Google Docs|
@@ -13,7 +21,12 @@
 
 ## GitHub Wiki
 
+### Emojis
+
+[[https://www.webfx.com/tools/emoji-cheat-sheet/]]
+
 ### Mathematische Formeln
 
 Es werden eine Menge Markups unterstützt vielleicht geht darüber was (z.B. Textile)?  
 Alternativ geht auf jeden Fall [[mathURL|http://mathurl.com]].
+
