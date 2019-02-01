@@ -6,6 +6,8 @@
 Brainstorming aus WhatsApp-Gruppe
 
 ⚠️ Alles noch abzustimmen, zu vervollständigen, zu sortieren, ...  ⚠️ 
+
+
 [1.2., ...] Hendrik Jörns:
 - ca. 8km/h Höchstgeschwindigkeit 
 - auto- und remote Modus
