@@ -1,7 +1,9 @@
 # Anforderungen
-## Systemanforderungen
+## System
 
-Brainstorming aus WhatsApp-Gruppe (zu vervollständigen, sortieren, ...). 
+Brainstorming aus WhatsApp-Gruppe
+
+⚠️ Alles noch abzustimmen, zu vervollständigen, zu sortieren, ...  ⚠️ 
 
 [27.1., 16:44] Stefan Buhrs:
 - Muss 1500 m^2 packen
@@ -31,3 +33,21 @@ Brainstorming aus WhatsApp-Gruppe (zu vervollständigen, sortieren, ...).
 
 [28.1., 18:56] Hendrik Jörns:  
 - Ach ja bei den Anforderungen ist natürlich der Autostart Mechanismus nicht zu vergessen.
+
+## Hardware
+
+## Software
+
+# Features
+
+## System
+
+## Software
+
+Stefan:
+Strategien Bahnplanung
+* Zeitoptimal
+* Energieeffizient (geht da was?)
+* Wegpunkte
+* Fussballrasen (Streifen), wie geht das überhaupt?
+* Teach-In (manuell abfahren, danach automatische Wiederholung)
