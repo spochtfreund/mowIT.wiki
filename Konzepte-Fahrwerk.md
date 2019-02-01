@@ -8,7 +8,7 @@ _Quelle: https://de.wikipedia.org/wiki/Fahrerloses_Transportfahrzeug_
 Tex  
 <img src="https://latex.codecogs.com/svg.latex?v_{L}=\omega\cdot\left(r_M-\frac{w}{2}\right)" />  
 <img src="https://latex.codecogs.com/svg.latex?v_{R}=\omega\cdot\left(r_M+\frac{w}{2}\right)" />  
-<img src="https://latex.codecogs.com/svg.latex?\omega=\frac{v_{R,R}-v_{R,L}}{w}" />  
+<img src="https://latex.codecogs.com/svg.latex?\omega=\frac{v_{R}-v_{L}}{w}" />  
 
 Pseudocode
 
