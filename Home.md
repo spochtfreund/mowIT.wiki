@@ -1,7 +1,7 @@
 We are mowIT and we like to mowIT.
 
 ## Projektarbeit
-[[Informationsablage]]
+[[Versionsverwaltung]]
 
 ## Projektumsetzung
 1. [[Anforderungen]]
