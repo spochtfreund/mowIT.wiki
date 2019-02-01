@@ -1,0 +1,1 @@
+Wir sollten schon recht früh festlegen welches Budget wir uns für das Projekt festlegen.
