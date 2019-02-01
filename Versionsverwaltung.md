@@ -41,6 +41,7 @@ InfoCard für Syntax: [Tex](https://www.google.com/url?q=https://www.math.brown.
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-\omega\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 
 ### Bilder
-Auch ziemlich einfach. Einaml das Wiki Repo clonen, Bilder rein und commit und push und schon einfach referenzieren. Wenn es im Ordner images liegt z.B. `[[images/Treppe_nah.jpg | width=200px]]`
+Auch ziemlich einfach. Einaml das Wiki Repo clonen, Bilder rein und commit und push und schon einfach referenzieren. Wenn es im Ordner images liegt 
+z.B. `[[images/Treppe_nah.jpg | width=200px]]`
 
 [[images/Treppe_nah.jpg | width=200px]]
