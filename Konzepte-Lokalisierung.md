@@ -2,6 +2,7 @@
 * Mindestens drei Landmarken sichtbar
 * Positionierung der Landmarken untereinander muss bekannt sein
 * Bestimmung von Ego-Pose und -Orientierung über Winkel zu  den Landmarken
+
 Laser: +
 Kamera: +
 
