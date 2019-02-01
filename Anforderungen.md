@@ -1,9 +1,17 @@
+
+
 # Anforderungen
 ## System
 
 Brainstorming aus WhatsApp-Gruppe
 
 ⚠️ Alles noch abzustimmen, zu vervollständigen, zu sortieren, ...  ⚠️ 
+[1.2., ...] Hendrik Jörns:
+- ca. 8km/h Höchstgeschwindigkeit 
+- auto- und remote Modus
+- höhenverstellbar 
+- Mulchfähig
+- Die Kontur der Rasenfläche und die Bahn sollte aus einem üblichen cad. dateiformat einlesbar und editierbar sein (z.b. dxf).
 
 [27.1., 16:44] Stefan Buhrs:
 - Muss 1500 m^2 packen
