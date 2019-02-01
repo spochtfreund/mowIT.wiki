@@ -1,12 +1,12 @@
-## Code
+# Code
 
 GitHub Repository
 
-## Sonstiges
+# Sonstiges
 
 :warning: Abzustimmen :warning:
 
-# Ansätze
+## Ansätze
 
 |   |txt+git|doc+git|GitHub Wiki|Confluence|Google Docs|
 |---|---|---|---|---|---|
