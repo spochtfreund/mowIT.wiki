@@ -42,6 +42,7 @@ InfoCard für Syntax: [Tex](https://www.google.com/url?q=https://www.math.brown.
 
 ### Bilder
 Auch ziemlich einfach. Einaml das Wiki Repo clonen, Bilder rein und commit und push und schon einfach referenzieren. Wenn es im Ordner images liegt 
+
 z.B. `[[images/Treppe_nah.jpg | width=200px]]`
 
 [[images/Treppe_nah.jpg | width=200px]]
