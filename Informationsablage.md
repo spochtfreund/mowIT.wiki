@@ -2,7 +2,7 @@
 
 |   |txt+git|doc+git|GitHub Wiki|Confluence|Google Docs|
 |---|---|---|---|---|---|
-|Mergen/Collarboration|++|--|++|++|+|
+|Mergen/Collaboration|++|--|++|++|+|
 |Bilder|--|+|-|+|+|
 |Formeln|--|+|?(siehe unten)|+|?|
 |Workflow|o|--|++|++|++|
