@@ -1,10 +1,10 @@
-## Sensoren
+# Sensoren
 
-### Laser
-### Kamera
+## Laser
+## Kamera
 
-
-## Algorithmen
+# Algorithmen
+## Absolute Verfahren
 
 ### Triangulation
 * Mindestens drei Landmarken sichtbar
@@ -21,3 +21,13 @@ Kamera: +
 
 Laser: ++  
 Kamera: -
+
+## Relative Verfahren
+
+### Odometrie
+
+## Fusion
+
+### Kalman-Filter
+
+Standard. Funktioniert.
