@@ -1,5 +1,9 @@
-# Kinematik
 
+- die Antriebsräder sollten in Fahrtrichtung vorne angebracht sein. 
+- hinten könnten dann zwei Pendelrollen angebracht sein.
+
+
+# Kinematik
 ![Fahrwerke](https://upload.wikimedia.org/wikipedia/de/5/55/Fahrwerke.png)
 _Quelle: https://de.wikipedia.org/wiki/Fahrerloses_Transportfahrzeug_
 
