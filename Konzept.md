@@ -1,10 +1,14 @@
 Hier wird das Konzept beschrieben.
 
-### Antrieb
+### Fahrwerk
 
-[[Konzepte Antrieb]]  
+[[Konzepte Fahrwerk]]  
 
 Auswahl: Diffentialantrieb (mit/ohne Kette)
+
+### Antrieb
+
+Konzepte? Nabenantrieb?
 
 ### Lokalisierung
 
