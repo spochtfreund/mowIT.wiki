@@ -7,6 +7,7 @@ Brainstorming aus WhatsApp-Gruppe
 
 ⚠️ Alles noch abzustimmen, zu vervollständigen, zu sortieren, ...  ⚠️ 
 
+:information_source: [2.2., Stefan]: Das mit dem Datum und Namen in eckigen Klammern war einfach nur Copy&Paste aus WhatsApp. Wollen wir das beibehalten (ohne Uhrzeit)?
 
 [1.2., ...] Hendrik Jörns:
 - ca. 8km/h Höchstgeschwindigkeit 
@@ -43,6 +44,9 @@ Brainstorming aus WhatsApp-Gruppe
 
 [28.1., 18:56] Hendrik Jörns:  
 - Ach ja bei den Anforderungen ist natürlich der Autostart Mechanismus nicht zu vergessen.
+
+[2.2. Stefan]
+- Das System muss mit unebenem (in welchen Grenzen?] Gelände zurechtkommen
 
 ## Hardware
 
