@@ -2,6 +2,8 @@
 
 [Stefan] Absolut! Würde gerne mal ein Gefühl für die Kosten bekommen. Denke der wesentliche Anteil sind die Bauteile für den Prototyp, Controller und Sensorik. Können wir das schon abschätzen? Dann noch 20% Puffer drauf und dann haben wir schon eine Hausnummer.
 
+[Stefan] Laser ist potenziell zu teuer. Industriequalität kostet 2 - 10 k€. Muss mal sichten was es noch so gibt. Mehr dazu auf der [[Lokalisierungsseite|Konzepte Lokalisierung#sensoren]]. Schätze wenn es Laser sein soll müssen wir im Hobbybereich immer noch 500 € einplanen. Überlege mir gerade was auf Kamerabasis. Skizze kommt.
+
 ## Kostenverteilung
 
 ### Vorschlag 1
