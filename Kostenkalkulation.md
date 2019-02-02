@@ -1,4 +1,6 @@
-Wir sollten schon recht früh festlegen welches Budget wir uns für das Projekt festlegen.
+[Hendrik] Wir sollten schon recht früh festlegen welches Budget wir uns für das Projekt festlegen.
+
+[Stefan] Absolut! Würde gerne mal ein Gefühl für die Kosten bekommen. Denke der wesentliche Anteil sind die Bauteile für den Prototyp, Controller und Sensorik. Können wir das schon abschätzen? Dann noch 20% Puffer drauf und dann haben wir schon eine Hausnummer.
 
 ## Kostenverteilung
 
