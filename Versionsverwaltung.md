@@ -11,11 +11,12 @@ GitHub Repository
 |   |txt+git|doc+git|GitHub Wiki|Confluence|Google Docs|
 |---|---|---|---|---|---|
 |Mergen/Collaboration|++|--|++|++|+|
-|Bilder|--|+|-|+|+|
-|Formeln|--|+|?(siehe unten)|+|?|
+|Bilder/Dateien|--|+|-|+|+|
+|Formeln|--|+|+|+|?|
 |Workflow|o|--|++|++|++|
 |Versionierung|o|--|++|++|?|
-|Smartphone|-|-|++|++|+|
+|mit Smartphone nutzbar|-|-|++|++|+|
+|Diskussion/Kommentare|--|+|-|++|?|
 |Kosten|0$|0$|0$(public)/7$-25$(private)|10$|0$|
 |Sonstiges|||Alles auf einer Plattform/Seite|(Jira)|||
 
