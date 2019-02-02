@@ -1,7 +1,18 @@
 # Sensoren
 
 ## Laser
+
+-- Sehr teuer
+
+Marktübersicht:
+
+[[https://www.dronezon.com/learn-about-drones-quadcopters/best-lidar-sensors-for-drones-great-uses-for-lidar-sensors/]]
+
+[[https://autonomoustuff.com/product-category/lidar/page/3/]]
+
 ## Kamera
+
+\+ preiswert
 
 # Algorithmen
 ## Absolute Verfahren
