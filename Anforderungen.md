@@ -7,6 +7,9 @@ Brainstorming aus WhatsApp-Gruppe
 
 ⚠️ Alles noch abzustimmen, zu vervollständigen, zu sortieren, ...  ⚠️ 
 
+[3.2. Hendrik]:
+eine Anforderung ist eine einfache Modularität. Die Antriebseinheiten und Sensorik Module sollten sich einfach an jeden beliebigen Rasenmäher stecken lassen.
+
 :information_source: [2.2., Stefan]: Das mit dem Datum und Namen in eckigen Klammern war einfach nur Copy&Paste aus WhatsApp. Wollen wir das beibehalten (ohne Uhrzeit)?
 
 [1.2., ...] Hendrik Jörns:
