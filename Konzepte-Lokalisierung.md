@@ -22,6 +22,51 @@ Marktübersicht:
 
 [[https://autonomoustuff.com/product-category/lidar/page/3/]]
 
+### Künstliche Landmarken
+
+#### Uncodiert
+
+    +-+
+    |x|
+    |x|
+    |x|
+    |x|
+    |x|
+    |x|
+    |x|
+    +-+
+
+Abmessungen z.B. 5 cm x 1 m (Winkelunabhängigkeit)
+
+⚠️ Sichere Höhe ausrechnen
+
+
+#### Codiert
+
+Zum Beispiel (ähnlich Barcode)
+
+    +-----+
+    |x x x|
+    |x x x|
+    |x x x|
+    |x x x|
+    |x x x|
+    |x x x|
+    |x x x|
+    +-----+
+
+3 Bit <=> 8 Marker
+
+Hier: Anfang - 0 - 1 - 0 - Ende
+
+
+#### Produkte
+
+[[3M 3000X|http://multimedia.3m.com/mws/media/590245O/3m-prismatic-remote-sensing-target-3000x-flyer.pdf]]
+
+![](https://www.identi-tape.com/photos/3MhgVR3-large.jpg)
+
+
 ## Kamera
 
 \+ preiswert
@@ -37,7 +82,7 @@ Messgrößen
 Unterstützt
 
 * Künstliche Landmarken (Shapes, 2D-Codes)
-* Singuläre Punkte / Features (SIFT, SURF, ...)
+* Singuläre Punkte / Features (SIFT, SURF, ...) / Visuelle Odometrie
 
 # Algorithmen
 ## Absolute Verfahren
