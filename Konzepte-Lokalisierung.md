@@ -4,6 +4,18 @@
 
 -- Sehr teuer
 
+Messgrößen:
+
+* Entfernung 
+* Reflektivität
+
+über Winkel
+
+Unterstützt:
+
+* Künstliche Landmarken (Reflektoren)
+* Scan Matching
+
 Marktübersicht:
 
 [[https://www.dronezon.com/learn-about-drones-quadcopters/best-lidar-sensors-for-drones-great-uses-for-lidar-sensors/]]
@@ -13,6 +25,19 @@ Marktübersicht:
 ## Kamera
 
 \+ preiswert
+
+Messgrößen
+
+* Farbwert
+* Sättigung
+* Helligkeit
+
+über Rasterbild
+
+Unterstützt
+
+* Künstliche Landmarken (Shapes, 2D-Codes)
+* Singuläre Punkte / Features (SIFT, SURF, ...)
 
 # Algorithmen
 ## Absolute Verfahren
@@ -36,8 +61,6 @@ Kamera: -
 ## Relative Verfahren
 
 ### Odometrie
-
-### Scan Matching
 
 ## Fusion
 
