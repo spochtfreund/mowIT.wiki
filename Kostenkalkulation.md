@@ -22,3 +22,5 @@ Beispiel 1: Alle finden Confluence gut. Nur Stefan will gerne damit rumspielen u
 Beispiel 2: Elektromotoren finden alle gut, weil unumgänglich :smiley: . Kosten durch drei.
 
 Zu kompliziert?
+
+Diskussion in Issue verschoben. 
