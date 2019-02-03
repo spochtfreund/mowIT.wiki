@@ -23,4 +23,4 @@ Beispiel 2: Elektromotoren finden alle gut, weil unumgänglich :smiley: . Kosten
 
 Zu kompliziert?
 
-Diskussion in Issue verschoben. 
+Diskussion in Issue #1 verschoben. 
