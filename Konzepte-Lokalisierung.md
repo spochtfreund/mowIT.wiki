@@ -108,6 +108,8 @@ Kamera: -
 
 ### Odometrie
 
+### IMU
+
 ## Fusion
 
 ### Kalman-Filter
