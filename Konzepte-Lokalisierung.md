@@ -85,6 +85,10 @@ Unterstützt
 * Künstliche Landmarken (Shapes, 2D-Codes)
 * Singuläre Punkte / Features (SIFT, SURF, ...) / Visuelle Odometrie
 
+## Funk / Satellit
+
+GPS/dGPS
+
 # Algorithmen
 ## Absolute Verfahren
 
