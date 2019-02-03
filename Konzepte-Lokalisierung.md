@@ -62,9 +62,10 @@ Hier: Anfang - 0 - 1 - 0 - Ende
 
 #### Produkte
 
-[[3M 3000X|http://multimedia.3m.com/mws/media/590245O/3m-prismatic-remote-sensing-target-3000x-flyer.pdf]]
+* [[3M 3000X|http://multimedia.3m.com/mws/media/590245O/3m-prismatic-remote-sensing-target-3000x-flyer.pdf]]
+* [[Sick REF_PLUS|https://www.sick.com/de/de/ref-plus-r50/p/p243738]]
 
-![](https://www.identi-tape.com/photos/3MhgVR3-large.jpg)
+![](https://cdn.sick.com/media/150/0/20/020/IM0037020.png)
 
 
 ## Kamera
