@@ -2,14 +2,14 @@
 
 GitHub Repository
 
-# Sonstiges
+# Informationen
 
 :warning: Abzustimmen :warning:
 
 ## Ansätze
 
-|   |txt+git|doc+git|GitHub Wiki|Confluence|Google Docs|
-|---|---|---|---|---|---|
+|   |txt+git|doc+git|GitHub Wiki|Confluence|Google Docs|MediaWiki|
+|---|---|---|---|---|---|---|
 |Mergen/Collaboration|++|--|++|++|+|
 |Bilder/Dateien|--|+|-|+|+|
 |Formeln|--|+|+|+|?|
