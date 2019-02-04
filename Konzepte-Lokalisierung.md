@@ -1,4 +1,4 @@
-# Sensoren
+# Optische Sensoren
 
 ## Laser
 
@@ -87,9 +87,9 @@ Unterstützt
 * Künstliche Landmarken (Shapes, 2D-Codes)
 * Singuläre Punkte / Features (SIFT, SURF, ...) / Visuelle Odometrie
 
-## Funk / Satellit
+## Funk Sensoren 
 
-GPS/dGPS
+# GPS/dGPS
 
 # Algorithmen
 ## Absolute Verfahren
