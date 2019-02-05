@@ -23,7 +23,7 @@ eine Anforderung ist eine einfache Modularität. Die Antriebseinheiten und Senso
 - Muss 1500 m^2 packen
 - Darf sich nicht durch Laub, kleine Äste und Eicheln beeinträchtigen lassen
 - Muss sicher sein (v.a. gegen Kinder)
-- Soll geplante Bahnen abfahren (nicht zufällig). 
+- ~~Soll geplante Bahnen abfahren (nicht zufällig).~~ [#5](../../issues/5)
 
 [27.1., 16:52] Christian Heep: 
 - das System muss dem Nutzer die Möglichkeit bieten, Informationen abzurufen.  
