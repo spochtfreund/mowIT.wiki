@@ -1,0 +1,34 @@
+# Telko 07.02.19
+
+Teilnehmer: J, C, S
+
+Separate Label {system}+{requirement}, statt {system requirement}, um Requirements mehreren Ebenen zuordnen zu können
+
+Brainstorming Systemanforderungen
+- Das System soll mit Steigungen zurecht kommen
+- Das System soll mit unebenem Gelände zurecht kommen
+- Darf sich nicht durch Laub, kleine Äste und Eicheln beeinträchtigen lassen
+- Das System muss mit Rasenflächen zurechtkommen, die durch Hindernisse unterbrochen sind (Baum, Haus, ...).
+- Das System muss statische (Baum) und dynamische (Mensch) Hindernisse auf der Rasenfläche tolerieren.
+- Das System soll nicht mit Hindernissen kollidieren 
+- Das System muss sich bei einer kollision sofort abschalten
+- Das System sollte Hinderniss möglicht kollisionsfrei erkennen
+- Das System soll als Umrüstkit konzipiert sein (an verschiedene Rasenmähermodelle anbaubar sein(elektrisch/verbrenner))
+- Das System soll über kabellos (Smartphone/Notebook/Tablet/...) bedienbar sein
+- Anbindung WLAN ist ausreichend
+-> Die App soll einen manuellen Modus (vorwärts rückwärts links rechts)
+-> Die App den einen automatischen Modus starten können 
+- Das System soll sich zügig fortbewegen (6-8 km/h), Merker: 6 km/h Sicherheitsrelevant
+- Das System soll mulchfähig sein
+- Das System muss so konstruiert sein, dass es nicht auf dem Rasen verreckt (Rasen darf nicht an den Rädern kleben bleiben)
+
+
+Definitionen
+- Hindernis
+- Steigung
+- ...
+
+Label {task} anlegen
+
+
+Zeitplan: Systemanforderungen fertigstellen, nächster Schritt Systemkonzept
