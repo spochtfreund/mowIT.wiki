@@ -15,6 +15,7 @@ Unterstützt:
 
 * Künstliche Landmarken (Reflektoren)
 * Scan Matching
+* Direkte Hinderniserkennung
 
 Marktübersicht:
 
