@@ -69,6 +69,12 @@ Hier: Anfang - 0 - 1 - 0 - Ende
 
 ![](https://cdn.sick.com/media/150/0/20/020/IM0037020.png)
 
+#### Aktive Landmarken
+
+IR LED
+
+Reichweite?
+
 
 ## Kamera
 
