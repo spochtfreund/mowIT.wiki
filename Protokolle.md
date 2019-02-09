@@ -5,8 +5,8 @@ Teilnehmer: J, C, S
 Separate Label {system}+{requirement}, statt {system requirement}, um Requirements mehreren Ebenen zuordnen zu können
 
 Brainstorming Systemanforderungen
-- Das System soll mit Steigungen zurecht kommen
-- Das System soll mit unebenem Gelände zurecht kommen
+- Das System soll mit Steigungen zurecht kommen [#20](../../issues/20)
+- Das System soll mit unebenem Gelände zurecht kommen [#21](../../issues/21)
 - Darf sich nicht durch Laub, kleine Äste und Eicheln beeinträchtigen lassen
 - Das System muss mit Rasenflächen zurechtkommen, die durch Hindernisse unterbrochen sind (Baum, Haus, ...).
 - Das System muss statische (Baum) und dynamische (Mensch) Hindernisse auf der Rasenfläche tolerieren.
