@@ -5,31 +5,27 @@
 
 Brainstorming aus WhatsApp-Gruppe
 
-⚠️ Alles noch abzustimmen, zu vervollständigen, zu sortieren, ...  ⚠️ 
-
 [3.2. Hendrik]:
-eine Anforderung ist eine einfache Modularität. Die Antriebseinheiten und Sensorik Module sollten sich einfach an jeden beliebigen Rasenmäher stecken lassen.
-
-:information_source: [2.2., Stefan]: Das mit dem Datum und Namen in eckigen Klammern war einfach nur Copy&Paste aus WhatsApp. Wollen wir das beibehalten (ohne Uhrzeit)?
+eine Anforderung ist eine einfache Modularität. Die Antriebseinheiten und Sensorik Module sollten sich einfach an jeden beliebigen Rasenmäher stecken lassen. [#28](../../issues/28)
 
 [1.2., ...] Hendrik Jörns:
-- ca. 8km/h Höchstgeschwindigkeit 
+- ca. 8km/h Höchstgeschwindigkeit [#31](../../issues/31)
 - auto- und remote Modus
 - höhenverstellbar 
-- Mulchfähig
+- Mulchfähig [#32](../../issues/32)
 - Die Kontur der Rasenfläche und die Bahn sollte aus einem üblichen cad. dateiformat einlesbar und editierbar sein (z.b. dxf).
 
 [27.1., 16:44] Stefan Buhrs:
 - Muss 1500 m^2 packen
-- Darf sich nicht durch Laub, kleine Äste und Eicheln beeinträchtigen lassen
-- Muss sicher sein (v.a. gegen Kinder)
-- ~~Soll geplante Bahnen abfahren (nicht zufällig).~~ [#5](../../issues/5)
+- Darf sich nicht durch Laub, kleine Äste und Eicheln beeinträchtigen lassen [#22](../../issues/22)
+- Muss sicher sein (v.a. gegen Kinder) [#24](../../issues/24)[#25](../../issues/25)[#26](../../issues/26)
+- Soll geplante Bahnen abfahren (nicht zufällig). [#5](../../issues/5)
 
 [27.1., 16:52] Christian Heep: 
 - das System muss dem Nutzer die Möglichkeit bieten, Informationen abzurufen.  
 
 [27.1., 16:53] Christian Heep: 
-- das System muss dem Nutzer die Möglichkeit bieten, über eine App den Mähvorgang zu starten und zu stoppen.  
+- das System muss dem Nutzer die Möglichkeit bieten, über eine App den Mähvorgang zu starten und zu stoppen.  [#29](../../issues/29)
 [27.1., 16:54] Christian Heep: 
 - Das System darf nicht auf eine Technologie für die App beschränkt sein. Android muss, Apple darf nicht. 😉. 
 [27.1., 16:55] Christian Heep: 
@@ -42,14 +38,14 @@ eine Anforderung ist eine einfache Modularität. Die Antriebseinheiten und Senso
 [27.1., 18:10] Christian Heep:  
 ~~Wie is n das mit Flächen auf denen viele Bäume oder Büsche stehen. Oder wenn die Fläche um das Haus herum geht? Soll so was auch unterstütz werden? Das soll doch optisch funktionieren, oder?~~  
 
-- Das System muss statische (Baum) und dynamische (Mensch) Hindernisse auf der Rasenfläche tolerieren.
-- Das System muss mit Rasenflächen zurechtkommen, die durch Hindernisse unterbrochen sind (Baum, Haus, ...).
+- Das System muss statische (Baum) und dynamische (Mensch) Hindernisse auf der Rasenfläche tolerieren. [#24](../../issues/24)
+- Das System muss mit Rasenflächen zurechtkommen, die durch Hindernisse unterbrochen sind (Baum, Haus, ...). [#23](../../issues/23)
 
 [28.1., 18:56] Hendrik Jörns:  
 - Ach ja bei den Anforderungen ist natürlich der Autostart Mechanismus nicht zu vergessen.
 
 [2.2. Stefan]
-- Das System muss mit unebenem (in welchen Grenzen?] Gelände zurechtkommen
+- Das System muss mit unebenem (in welchen Grenzen?] Gelände zurechtkommen [#21](../../issues/21)
 
 ## Hardware
 
