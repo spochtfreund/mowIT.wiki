@@ -3,7 +3,9 @@
 # Anforderungen
 ## System
 
-Brainstorming aus WhatsApp-Gruppe
+[Systemanforderungen](https://github.com/spochtfreund/mowIT/issues?utf8=✓&q=is%3Aissue+label%3Arequirement+label%3Asystem+-label%3Arejected+)
+
+### Brainstorming aus WhatsApp-Gruppe
 
 [3.2. Hendrik]:
 eine Anforderung ist eine einfache Modularität. Die Antriebseinheiten und Sensorik Module sollten sich einfach an jeden beliebigen Rasenmäher stecken lassen. [#28](../../issues/28)
