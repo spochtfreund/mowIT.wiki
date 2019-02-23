@@ -1,6 +1,6 @@
 # Arduino
 
-# Controlling
+# Controllino
 
 # Atmel ATmega
 
