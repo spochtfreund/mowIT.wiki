@@ -1,5 +1,5 @@
-# Konzept A
+# Konzept A: Deichselregler + Drehzahlregler
 
-Kaskade
 
-Deichselregler + Drehzahlregler
+
+[[images/Bahnregelung.svg]]
