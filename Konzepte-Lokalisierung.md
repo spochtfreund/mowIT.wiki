@@ -1,4 +1,4 @@
-# Sensoren
+# Optische Sensoren
 
 ## Laser
 
@@ -15,12 +15,67 @@ Unterstützt:
 
 * Künstliche Landmarken (Reflektoren)
 * Scan Matching
+* Direkte Hinderniserkennung
 
 Marktübersicht:
+
+[[https://www.robotshop.com/en/rotational.html]]
 
 [[https://www.dronezon.com/learn-about-drones-quadcopters/best-lidar-sensors-for-drones-great-uses-for-lidar-sensors/]]
 
 [[https://autonomoustuff.com/product-category/lidar/page/3/]]
+
+### Künstliche Landmarken
+
+#### Uncodiert
+
+    +-+
+    |x|
+    |x|
+    |x|
+    |x|
+    |x|
+    |x|
+    |x|
+    +-+
+
+Abmessungen z.B. 5 cm x 1 m (Winkelunabhängigkeit)
+
+⚠️ Sichere Höhe ausrechnen
+
+
+#### Codiert
+
+Zum Beispiel (ähnlich Barcode)
+
+    +-----+
+    |x x x|
+    |x x x|
+    |x x x|
+    |x x x|
+    |x x x|
+    |x x x|
+    |x x x|
+    +-----+
+
+3 Bit <=> 8 Marker
+
+Hier: Anfang - 0 - 1 - 0 - Ende
+
+
+#### Produkte
+
+* [[3M 3000X|http://multimedia.3m.com/mws/media/590245O/3m-prismatic-remote-sensing-target-3000x-flyer.pdf]]
+* [[Sick REF_PLUS|https://www.sick.com/de/de/ref-plus-r50/p/p243738]]
+
+![](https://cdn.sick.com/media/150/0/20/020/IM0037020.png)
+
+#### Aktive Landmarken
+
+IR LED
+
+Reichweite?
+
 
 ## Kamera
 
@@ -37,7 +92,11 @@ Messgrößen
 Unterstützt
 
 * Künstliche Landmarken (Shapes, 2D-Codes)
-* Singuläre Punkte / Features (SIFT, SURF, ...)
+* Singuläre Punkte / Features (SIFT, SURF, ...) / Visuelle Odometrie
+
+# Funk Sensoren 
+
+## GPS/dGPS
 
 # Algorithmen
 ## Absolute Verfahren
@@ -61,6 +120,8 @@ Kamera: -
 ## Relative Verfahren
 
 ### Odometrie
+
+### IMU
 
 ## Fusion
 

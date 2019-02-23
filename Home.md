@@ -1,9 +1,4 @@
 We are mowIT and we like to mowIT.
 
-What is mowIT? [mowIT](mowIT)
-
 ## Nächste Schritte
-
-1. Entscheidung über [[Ablage von Informationen|Versionsverwaltung#ansätze]] (nicht Code)
-2. [[Anforderungen]] vervollständigen
-3. [[Konzept]] erarbeiten
+Systemkonzept auf Basis der [Systemanforderungen](https://github.com/spochtfreund/mowIT/issues?utf8=✓&q=is%3Aissue+label%3Arequirement+label%3Asystem+-label%3Arejected+) erarbeiten.
