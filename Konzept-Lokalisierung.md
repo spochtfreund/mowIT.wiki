@@ -1,4 +1,26 @@
-# Optische Sensoren
+# Konzepte
+
+## Nur Lidar
+Lidar für Lokalisierung und Hinderniserkennung
+
++ Nur 1 Sensor
++ Ausgereift
+- Teuer
+
+## "Theodolit" + IR/US
+
+- Zeitaufwand
+
++ Kostengünstig
+
+
+## Nur omnidirektionale Kamera
+
++ Nur 1 Sensor
+
+- Algorithmischer Aufwand/Robustheit
+
+# Sensoren
 
 ## Laser
 
