@@ -33,13 +33,18 @@ Unterstützt:
 
 #### Auswahl
 
-RPLidar
+|Hersteller|Modell|360°|nominelle Reichweite|Preis|Reflektionssignal
+|---|---|---|---|---|---|
+|RPLidar|   |   |   |   | |
+|YLidar|   |   |   |   | |
+|LeddarTech|LeddarOne|   |   |  |   |   |
+|Garmin|LIDAR-Lite v3|   |   |   |   ||
+|   |   |   |   |   |   |
+|   |   |   |   |   |   |
 
-YLidar
+ 
 
-LeddarTech LeddarOne
-
-Garmin LIDAR-Lite v3
+ 
 
 ### Künstliche Landmarken
 
