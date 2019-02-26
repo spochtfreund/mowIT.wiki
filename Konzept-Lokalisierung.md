@@ -33,8 +33,8 @@ Unterstützt:
 
 #### Auswahl
 
-|Hersteller|Modell|360°|nominelle Reichweite|Preis|Reflektionssignal
-|---|---|---|---|---|---|
+|Hersteller|Modell|360°|nominelle Reichweite|Preis|Reflektionssignal|Outdoor|
+|---|---|---|---|---|---|---|
 |RPLidar|   |   |   |   | |
 |YLidar|   |   |   |   | |
 |LeddarTech|LeddarOne|   |   |  |   |   |
