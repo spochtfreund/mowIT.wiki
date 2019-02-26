@@ -35,7 +35,7 @@ Unterstützt:
 
 |Hersteller|Modell|360°|nominelle Reichweite|Preis|Reflektionssignal|Outdoor|
 |---|---|---|---|---|---|---|
-|RPLidar|   |   |   |   | |
+|Slamtec|RPLIDAR A3|Ja|25 m||Ja ("Quality")|Ja|
 |YLidar|   |   |   |   | |
 |LeddarTech|LeddarOne|   |   |  |   |   |
 |Garmin|LIDAR-Lite v3|   |   |   |   ||
