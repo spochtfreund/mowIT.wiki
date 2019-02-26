@@ -112,6 +112,10 @@ Unterstützt
 * Künstliche Landmarken (Shapes, 2D-Codes)
 * Singuläre Punkte / Features (SIFT, SURF, ...) / Visuelle Odometrie
 
+## Omnidirektionale Kamera
+
+[Vision-Based Localization and Mapping for an Autonomous Mower](https://www.google.com/url?sa=t&source=web&rct=j&url=http://vigir.missouri.edu/~gdesouza/Research/Conference_CDs/IEEE_IROS_2013/media/files/0814.pdf&ved=2ahUKEwia1Iy-ktrgAhVG06YKHa1ZBp0QFjAIegQICBAB&usg=AOvVaw3UgHW0Zrt4241eJGd9E644)
+
 # Funk Sensoren 
 
 ## GPS/dGPS
@@ -120,7 +124,7 @@ Unterstützt
 
 https://www.robotshop.com/en/indoor-navigation-positioning-system-starter-set-case-433mhz.html
 
-[An Outdoor High-Accuracy Local Positioning System for an Autonomous Robotic Golf Greens](https://www.google.com/url?sa=t&source=web&rct=j&url=https://pdfs.semanticscholar.org/9d68/297327ab83f62e4c3ffefc0b72391139fa06.pdf&ved=2ahUKEwia1Iy-ktrgAhVG06YKHa1ZBp0QFjACegQIAhAB&usg=AOvVaw2Q0XXfprQrd2YLZTMcJtQ6)
+[An Outdoor High-Accuracy Local Positioning System for an Autonomous Robotic Golf Greens Mower](https://www.google.com/url?sa=t&source=web&rct=j&url=https://pdfs.semanticscholar.org/9d68/297327ab83f62e4c3ffefc0b72391139fa06.pdf&ved=2ahUKEwia1Iy-ktrgAhVG06YKHa1ZBp0QFjACegQIAhAB&usg=AOvVaw2Q0XXfprQrd2YLZTMcJtQ6)
 
 Here is the website for the company that did the paper: http://www.precisepath.com/
 
