@@ -33,9 +33,9 @@ Unterstützt:
 
 #### Auswahl
 
-|Hersteller|Modell|360°|nominelle Reichweite|Preis|Reflektionssignal|Outdoor|
+|Hersteller|Modell|360°|nominelle Reichweite|Preis (EUR inkl. MwSt)|Reflektionssignal|Outdoor|
 |---|---|---|---|---|---|---|
-|Slamtec|RPLIDAR A3|Ja|25 m||Ja ("Quality")|Ja|
+|Slamtec|RPLIDAR A3|Ja|25 m|[599](https://www.robotshop.com/eu/en/slamtec-rplidar-a3-360-laser-scanner-25-m.html)|Ja ("Quality")|Ja|
 |YLidar|   |   |   |   | |
 |LeddarTech|LeddarOne|   |   |  |   |   |
 |Garmin|LIDAR-Lite v3|   |   |   |   ||
