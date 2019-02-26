@@ -33,7 +33,12 @@ Unterstützt:
 
 #### Auswahl
 
+RPLidar
+
+YLidar
+
 LeddarTech LeddarOne
+
 Garmin LIDAR-Lite v3
 
 ### Künstliche Landmarken
