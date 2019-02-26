@@ -39,8 +39,9 @@ Unterstützt:
 |YLidar|   |   |   |   | |
 |LeddarTech|LeddarOne|Nein|40 m  |115 USD|   |   |
 |Garmin|LIDAR-Lite v3|   |   |   |   ||
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
+|Hokoyu|   |Ja||>1000 EUR|||  
+|Sick/IBEO|LD|Ja||>3000 EUR|||  
+|Velodyne|Puck|Ja||>4000 EUR|||
 
  
 
