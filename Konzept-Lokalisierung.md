@@ -120,6 +120,11 @@ Unterstützt
 
 https://www.robotshop.com/en/indoor-navigation-positioning-system-starter-set-case-433mhz.html
 
+An Outdoor High-Accuracy Local Positioning System for an Autonomous Robotic Golf Greens Mower (you need IEEE access)
+
+Here is the website for the company that did the paper: http://www.precisepath.com/
+
+
 # Algorithmen
 ## Absolute Verfahren
 
