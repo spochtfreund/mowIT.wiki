@@ -118,15 +118,18 @@ Unterstützt
 
 # Funk Sensoren 
 
-## GPS/dGPS
+## GPS/dGPS/RTK
+
+https://hackaday.com/2017/03/01/where-are-the-autonomous-lawnmowers/
+
+### Produkte
+Reach RTK
 
 ## LPS
 
 https://www.robotshop.com/en/indoor-navigation-positioning-system-starter-set-case-433mhz.html
 
 [An Outdoor High-Accuracy Local Positioning System for an Autonomous Robotic Golf Greens Mower](https://www.google.com/url?sa=t&source=web&rct=j&url=https://pdfs.semanticscholar.org/9d68/297327ab83f62e4c3ffefc0b72391139fa06.pdf&ved=2ahUKEwia1Iy-ktrgAhVG06YKHa1ZBp0QFjACegQIAhAB&usg=AOvVaw2Q0XXfprQrd2YLZTMcJtQ6)
-
-Here is the website for the company that did the paper: http://www.precisepath.com/
 
 
 # Algorithmen
