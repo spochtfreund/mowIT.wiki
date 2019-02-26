@@ -31,6 +31,11 @@ Unterstützt:
 
 [[https://www.micro-epsilon.de/displacement-position-sensors/laser-distance-sensor/optoNCDT_ILR_1030_1031/]]
 
+#### Auswahl
+
+LeddarTech LeddarOne
+Garmin LIDAR-Lite v3
+
 ### Künstliche Landmarken
 
 #### Uncodiert
