@@ -68,7 +68,7 @@ Unterstützt:
 |Hokoyu|   |Ja||>1000 EUR|||  
 |Sick/IBEO|LD|Ja||>3000 EUR|||  
 |Velodyne|Puck|Ja||>4000 EUR|||
-
+|Sparkfun|TF03|Nein|180 m|229 USD|||
  
 
  
