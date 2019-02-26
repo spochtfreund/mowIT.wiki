@@ -3,28 +3,32 @@
 ## Nur Lidar
 Lidar für Lokalisierung und Hinderniserkennung
 
-+ Nur 1 Sensor
-+ Ausgereift
-- Teuer
+\+ Nur 1 Sensor
+
+\+ Ausgereift
+
+\- Teuer
 
 ## "Theodolit" + IR/US
 
-- Zeitaufwand
+\- Zeitaufwand
 
-+ Kostengünstig
+\+ Kostengünstig
 
 
 ## Nur omnidirektionale Kamera
 
-+ Nur 1 Sensor
+\+ Nur 1 Sensor
 
-- Algorithmischer Aufwand/Robustheit
+\- Algorithmischer Aufwand/Robustheit
 
-# Sensoren
+## GPS/dGPS + IR/US
 
-## Laser
+# Optische Sensoren
 
--- Sehr teuer
+## Lidar
+
+-- (Sehr) teuer
 
 Messgrößen:
 
@@ -73,39 +77,9 @@ Unterstützt:
 
 #### Uncodiert
 
-    +-+
-    |x|
-    |x|
-    |x|
-    |x|
-    |x|
-    |x|
-    |x|
-    +-+
-
-Abmessungen z.B. 5 cm x 1 m (Winkelunabhängigkeit)
-
-⚠️ Sichere Höhe ausrechnen
-
-
 #### Codiert
 
-Zum Beispiel (ähnlich Barcode)
-
-    +-----+
-    |x x x|
-    |x x x|
-    |x x x|
-    |x x x|
-    |x x x|
-    |x x x|
-    |x x x|
-    +-----+
-
-3 Bit <=> 8 Marker
-
-Hier: Anfang - 0 - 1 - 0 - Ende
-
+Z.B. ähnlich Barcode
 
 #### Produkte
 
@@ -171,4 +145,4 @@ Kamera: -
 
 ### Kalman-Filter
 
-Standard. Funktioniert.
+Standard
