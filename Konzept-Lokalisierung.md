@@ -120,6 +120,14 @@ Unterstützt
 
 ## GPS/dGPS/RTK
 
+\+ Ausgereift
+
+\+ Keine eigene Infrastruktur erforderlich (außer ggf. Basis)
+
+\+ Kann nicht verschmutzen
+
+\+ Unempfindlich gegen Störlicht
+
 https://hackaday.com/2017/03/01/where-are-the-autonomous-lawnmowers/
 
 http://grauonline.de/wordpress/?page_id=1468
