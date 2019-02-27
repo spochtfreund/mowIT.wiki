@@ -136,9 +136,11 @@ http://grauonline.de/wordpress/?page_id=1468
 
 [Reach M+](https://emlid.com/reach/)
 
-[SparkFun GPS-RTK2 Board](https://www.sparkfun.com/products/15136)
+[SparkFun GPS-RTK2](https://www.sparkfun.com/products/15136)
 
 [ArduSimple simpleRTK2B](https://www.ardusimple.com/store/)
+
+Oxford/OxTS (zu teuer/zu groß)
 
 ## LPS
 
