@@ -122,6 +122,8 @@ Unterstützt
 
 \+ Ausgereift
 
+\- Verschattung durch Bäume
+
 \+ Keine eigene Infrastruktur erforderlich (außer ggf. Basis)
 
 \+ Kann nicht verschmutzen
