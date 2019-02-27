@@ -127,7 +127,10 @@ http://grauonline.de/wordpress/?page_id=1468
 ### Produkte
 Reach RTK
 
-https://www.sparkfun.com/products/15136
+[SparkFun GPS-RTK2 Board]
+(https://www.sparkfun.com/products/15136)
+
+[ArduSimple simpleRTK2B](https://www.ardusimple.com/store/)
 
 ## LPS
 
