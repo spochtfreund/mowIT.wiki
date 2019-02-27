@@ -144,7 +144,7 @@ http://grauonline.de/wordpress/?page_id=1468
 
 Oxford/OxTS (zu teuer/zu groß)
 
-## LPS
+## LPS/RTLS
 
 https://www.robotshop.com/en/indoor-navigation-positioning-system-starter-set-case-433mhz.html
 
@@ -153,6 +153,8 @@ https://www.robotshop.com/en/indoor-navigation-positioning-system-starter-set-ca
 OpenRTLS
 
 [Pozyx](https://www.pozyx.io/shop/product/developer-s-kit-65)
+
+https://www.elektroniknet.de/design-elektronik/halbleiter/radino32-radio-modul-als-rtls-baustein-146524.html
 
 
 # Algorithmen
