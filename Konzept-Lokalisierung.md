@@ -120,11 +120,17 @@ OpenMV
 
 ## Omnidirektionale Kamera
 
+### Catadioptric
+
 [Vision-Based Localization and Mapping for an Autonomous Mower](https://www.google.com/url?sa=t&source=web&rct=j&url=http://vigir.missouri.edu/~gdesouza/Research/Conference_CDs/IEEE_IROS_2013/media/files/0814.pdf&ved=2ahUKEwia1Iy-ktrgAhVG06YKHa1ZBp0QFjAIegQICBAB&usg=AOvVaw3UgHW0Zrt4241eJGd9E644)
+
+### Multilens
 
 #### Produkte
 
 https://www.ptgrey.com/ladybug5-360-degree-usb3-spherical-camera-systems
+
+https://shop.360rize.com/product/360rize-pro6l-tcs-360-plug-n-play-rig-for-gopro-hero4/
 
 # Funk Sensoren 
 
