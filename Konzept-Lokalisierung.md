@@ -69,31 +69,6 @@ Unterstützt:
 |Sick/IBEO|LD|Ja||>3000 EUR|||  
 |Velodyne|Puck|Ja||>4000 EUR|||
 |Sparkfun|TF03|Nein|180 m|229 USD|||
- 
-
- 
-
-### Künstliche Landmarken
-
-#### Uncodiert
-
-#### Codiert
-
-Z.B. ähnlich Barcode
-
-#### Produkte
-
-* [[3M 3000X|http://multimedia.3m.com/mws/media/590245O/3m-prismatic-remote-sensing-target-3000x-flyer.pdf]]
-* [[Sick REF_PLUS|https://www.sick.com/de/de/ref-plus-r50/p/p243738]]
-
-![](https://cdn.sick.com/media/150/0/20/020/IM0037020.png)
-
-#### Aktive Landmarken
-
-IR LED
-
-Reichweite?
-
 
 ## Kamera
 
@@ -172,6 +147,32 @@ OpenRTLS
 
 https://www.elektroniknet.de/design-elektronik/halbleiter/radino32-radio-modul-als-rtls-baustein-146524.html
 
+# Landmarken
+
+Natürlich/Künstlich
+
+Aktiv/Passiv
+
+### Künstliche Landmarken
+
+#### Uncodiert
+
+#### Codiert
+
+Z.B. ähnlich Barcode
+
+#### Produkte
+
+* [[3M 3000X|http://multimedia.3m.com/mws/media/590245O/3m-prismatic-remote-sensing-target-3000x-flyer.pdf]]
+* [[Sick REF_PLUS|https://www.sick.com/de/de/ref-plus-r50/p/p243738]]
+
+![](https://cdn.sick.com/media/150/0/20/020/IM0037020.png)
+
+#### Aktive Landmarken
+
+IR LED
+
+Reichweite?
 
 # Algorithmen
 ## Absolute Verfahren
