@@ -1,29 +1,3 @@
-# Konzepte
-
-## Nur Lidar
-Lidar für Lokalisierung und Hinderniserkennung
-
-\+ Nur 1 Sensor
-
-\+ Ausgereift
-
-\- Teuer
-
-## "Theodolit" + IR/US
-
-\- Zeitaufwand
-
-\+ Kostengünstig
-
-
-## Nur omnidirektionale Kamera
-
-\+ Nur 1 Sensor
-
-\- Algorithmischer Aufwand/Robustheit
-
-## GPS/dGPS + IR/US
-
 # Optische Sensoren
 
 ## Lidar
@@ -153,29 +127,8 @@ https://www.elektroniknet.de/design-elektronik/halbleiter/radino32-radio-modul-a
 
 ||Natürlich|Künstlich/Passiv|Künstlich/Aktiv|Codiert|Andere|
 |---|---|---|---|---|---|
-|Lidar||||1D-Barcodes|
-|Kamera||||2D-Barcodes [AprilTag](https://april.eecs.umich.edu/software/apriltag) ArUco||
-
-### Künstliche Landmarken
-
-#### Uncodiert
-
-#### Codiert
-
-Z.B. ähnlich Barcode
-
-#### Produkte
-
-* [[3M 3000X|http://multimedia.3m.com/mws/media/590245O/3m-prismatic-remote-sensing-target-3000x-flyer.pdf]]
-* [[Sick REF_PLUS|https://www.sick.com/de/de/ref-plus-r50/p/p243738]]
-
-![](https://cdn.sick.com/media/150/0/20/020/IM0037020.png)
-
-#### Aktive Landmarken
-
-IR LED
-
-Reichweite?
+|Lidar|Ecken|Reflektor||1D-Barcodes|
+|Kamera|SIFT SURF|Tags|IR LED|2D-Barcodes [AprilTag](https://april.eecs.umich.edu/software/apriltag) ArUco||
 
 # Algorithmen
 ## Absolute Verfahren
