@@ -181,7 +181,7 @@ Reichweite?
 ### Triangulation
 * Mindestens drei Landmarken sichtbar
 * Positionierung der Landmarken untereinander muss bekannt sein
-* Bestimmung von Ego-Pose und -Orientierung über Winkel zu  den Landmarken
+* Bestimmung der Ego-Pose über Winkel zu den Landmarken
 
 Laser: +  
 Kamera: +
@@ -189,7 +189,7 @@ Kamera: +
 ### Trilateration
 * Mindestens drei Landmarken sichtbar
 * Positionierung der Landmarken untereinander muss bekannt sein
-* Bestimmung von Ego-Pose und -Orientierung über Abstände zu den Landmarken
+* Bestimmung der Ego-Pose über Abstände zu den Landmarken
 
 Laser: ++  
 Kamera: -
