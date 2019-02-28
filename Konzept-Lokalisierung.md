@@ -152,6 +152,7 @@ https://www.elektroniknet.de/design-elektronik/halbleiter/radino32-radio-modul-a
 ||Natürlich|Künstlich/Passiv|Künstlich/Aktiv|Codiert|Andere|
 |---|---|---|---|---|---|
 |Lidar|
+|Kamera||||2D Barcodes [AprilTag](https://april.eecs.umich.edu/software/apriltag)||
 
 ### Künstliche Landmarken
 
