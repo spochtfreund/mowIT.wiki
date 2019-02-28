@@ -107,7 +107,7 @@ https://www.ptgrey.com/ladybug5-360-degree-usb3-spherical-camera-systems
 
 https://shop.360rize.com/product/360rize-pro6l-tcs-360-plug-n-play-rig-for-gopro-hero4/
 
-# Funk Sensoren 
+# Funk/RTLS
 
 ## GPS/dGPS/RTK
 
@@ -135,7 +135,7 @@ http://grauonline.de/wordpress/?page_id=1468
 
 Oxford/OxTS (zu teuer/zu groß)
 
-## LPS/RTLS
+## LPS
 
 https://www.robotshop.com/en/indoor-navigation-positioning-system-starter-set-case-433mhz.html
 
@@ -147,11 +147,11 @@ OpenRTLS
 
 https://www.elektroniknet.de/design-elektronik/halbleiter/radino32-radio-modul-als-rtls-baustein-146524.html
 
-# Landmarken
+# Landmarken/Features
 
-Natürlich/Künstlich
-
-Aktiv/Passiv
+||Natürlich|Künstlich/Passiv|Künstlich/Aktiv|Codiert|Andere|
+|---|---|---|---|---|---|
+|Lidar|
 
 ### Künstliche Landmarken
 
