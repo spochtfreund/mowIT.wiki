@@ -27,11 +27,7 @@ Unterstützt:
 
 [[https://autonomoustuff.com/product-category/lidar/page/3/]]
 
-#### Einzelstrahl
 
-[[https://www.micro-epsilon.de/displacement-position-sensors/laser-distance-sensor/optoNCDT_ILR_1030_1031/]]
-
-#### Auswahl
 
 |Hersteller|Modell|360°|nominelle Reichweite|Preis|Reflektionssignal|Outdoor|
 |---|---|---|---|---|---|---|
@@ -39,13 +35,19 @@ Unterstützt:
 |YLIDAR|G4    |Ja|16 m| |
 |YLIDAR|F4 Pro|Ja|12 m|[157/186 EUR](https://www.robotshop.com/de/de/ydlidar-f4-pro-360-laserscanner.html)|
 |YLIDAR|F4    |Ja|12 m| |
+Hokoyu|   |Ja||>1000 EUR|||  
+|Sick/IBEO|LD|Ja||>3000 EUR|||  
+|Velodyne|Puck|Ja||>4000 EUR|||
+
+#### Einzelstrahl
+
+|Hersteller|Modell|360°|nominelle Reichweite|Preis|Reflektionssignal|Outdoor|
+|---|---|---|---|---|---|---|
 |LeddarTech|LeddarOne|Nein|40 m  |115 USD|   |   |
 |Garmin|LIDAR-Lite v3|Nein|||||
 |Garmin|LIDAR-Lite v3HP|Nein|||||
-|Hokoyu|   |Ja||>1000 EUR|||  
-|Sick/IBEO|LD|Ja||>3000 EUR|||  
-|Velodyne|Puck|Ja||>4000 EUR|||
-|Sparkfun|TF03|Nein|180 m|229 USD|||
+|Benewake|TF03|Nein|180 m|229 USD|||
+|Micro Epsilon|[ILR 1030](https://www.micro-epsilon.de/displacement-position-sensors/laser-distance-sensor/optoNCDT_ILR_1030_1031/)|
 
 ## Kamera
 
