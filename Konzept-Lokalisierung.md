@@ -40,7 +40,8 @@ Unterstützt:
 |YLIDAR|F4 Pro|Ja|12 m|[157/186 EUR](https://www.robotshop.com/de/de/ydlidar-f4-pro-360-laserscanner.html)|
 |YLIDAR|F4    |Ja|12 m| |
 |LeddarTech|LeddarOne|Nein|40 m  |115 USD|   |   |
-|Garmin|LIDAR-Lite v3|   |   |   |   ||
+|Garmin|LIDAR-Lite v3|Nein|||||
+|Garmin|LIDAR-Lite v3HP|Nein|||||
 |Hokoyu|   |Ja||>1000 EUR|||  
 |Sick/IBEO|LD|Ja||>3000 EUR|||  
 |Velodyne|Puck|Ja||>4000 EUR|||
