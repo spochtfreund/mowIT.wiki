@@ -3,6 +3,8 @@
 ![Fahrwerke](https://upload.wikimedia.org/wikipedia/de/5/55/Fahrwerke.png)
 _Quelle: https://de.wikipedia.org/wiki/Fahrerloses_Transportfahrzeug_
 
+\+ Kettenlaufwerk
+
 ## Differentialantrieb
 
 :warning: Die Stützrollen müssen drehbar sein!
