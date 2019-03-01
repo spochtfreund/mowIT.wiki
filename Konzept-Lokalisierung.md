@@ -46,7 +46,7 @@ Hokoyu|   |Ja||>1000 EUR|||
 |LeddarTech|LeddarOne|Nein|40 m  |115 USD|   |   |
 |Garmin|LIDAR-Lite v3|Nein|||||
 |Garmin|LIDAR-Lite v3HP|Nein|||||
-|Benewake|TF03|Nein|180 m|229 USD|||
+|Benewake|TF03|Nein|180 m|[229 USD](https://www.sparkfun.com/products/15180)|||
 |Micro Epsilon|[ILR 1030](https://www.micro-epsilon.de/displacement-position-sensors/laser-distance-sensor/optoNCDT_ILR_1030_1031/)|
 
 ## Kamera
