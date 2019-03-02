@@ -32,6 +32,7 @@ Unterstützt:
 |Hersteller|Modell|360°|nominelle Reichweite|Preis|Reflektionssignal|Outdoor|
 |---|---|---|---|---|---|---|
 |Slamtec|RPLIDAR A3|Ja|25 m|[499/599 EUR](https://www.robotshop.com/eu/en/slamtec-rplidar-a3-360-laser-scanner-25-m.html)|Ja ("Quality")|Ja|
+|Slamtec|RPLIDAR A2|Ja|12 m|[272/327 EUR](https://www.robotshop.com/eu/en/rplidar-a2m8-360-laser-scanner.html)|Ja ("Quality")|Ja|
 |YLIDAR|G4    |Ja|16 m| |
 |YLIDAR|F4 Pro|Ja|12 m|[157/186 EUR](https://www.robotshop.com/de/de/ydlidar-f4-pro-360-laserscanner.html)|
 |YLIDAR|F4    |Ja|12 m| |
