@@ -1,10 +1,17 @@
-# Fahrwerke
+# Übersicht
 
 ![Fahrwerke](https://upload.wikimedia.org/wikipedia/de/5/55/Fahrwerke.png)
 _Quelle: https://de.wikipedia.org/wiki/Fahrerloses_Transportfahrzeug_
 
-## Kinematik
-### Differentialantrieb
+\+ [Kettenlaufwerk](https://de.m.wikipedia.org/wiki/Kettenfahrzeug#Kettenlaufwerk)
+
+\+ [Rocker-Bogie](https://de.m.wikipedia.org/wiki/Rocker-Bogie)
+
+## Differentialantrieb
+
+:warning: Die Stützrollen müssen drehbar sein!
+
+### Kinematik
 
 [[images/kinematik_differential.svg]]
 
