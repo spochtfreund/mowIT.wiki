@@ -5,7 +5,7 @@ _Quelle: https://de.wikipedia.org/wiki/Fahrerloses_Transportfahrzeug_
 
 \+ [Kettenlaufwerk](https://de.m.wikipedia.org/wiki/Kettenfahrzeug#Kettenlaufwerk)
 
-\+ [Rocker-Boogie](https://de.m.wikipedia.org/wiki/Rocker-Bogie)
+\+ [Rocker-Bogie](https://de.m.wikipedia.org/wiki/Rocker-Bogie)
 
 ## Differentialantrieb
 
